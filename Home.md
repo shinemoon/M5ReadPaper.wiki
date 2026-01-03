@@ -1,7 +1,7 @@
 # ReadPaper
 
-Y.A.P.T.R. 
-![Screen](https://github.com/shinemoon/releaseReadPaper/blob/main/pics/cover.png)
+Y.A.P.T.R. - Yet Another PaperS3 Text Reader
+![Screen](https://github.com/shinemoon/M5ReadPaper/blob/main/wikipics/cover.png)
 
 ## 简介
 Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
@@ -13,7 +13,7 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
 
 ## 客户端工具
 
-![GUI](https://github.com/shinemoon/releaseReadPaper/blob/main/pics/ExtCover.png)
+![GUI](https://github.com/shinemoon/M5ReadPaper/blob/main/wikipics/extFront.png)
 
 从V1.3起，除了原有的浏览器网页访问，开始支持跨平台的浏览器扩展，用来进行文件管理、字体生成、公告发布以及未来其他扩展功能 (原有网页功能依然可以使用但是不会继续扩展）
 
@@ -21,12 +21,12 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
 
 [ReadPaper Utils@Google Chrome (梯子）](https://chromewebstore.google.com/detail/readpaper-utils/fgkgjmmeoaojnhkeiebbibgbodikmgoe)    
 [ReadPaper Utils@MicroSoft Edge](https://microsoftedge.microsoft.com/addons/detail/readpaper-utils/ablggfkhbegbnlgjbleoklekinmglnia)    
-ReadPaper Utils@Firefox: 审查中   
+[ReadPaper Utils@Firefox](https://addons.mozilla.org/zh-CN/firefox/addon/readpaper-utils/)   
 
 安卓移动端：在Firefox上架前，推荐狐猴浏览器然后从内嵌Chrome或者Edge市场安装.
 
+## [HTTP API](https://github.com/shinemoon/M5ReadPaper.wiki/blob/main/WIFI_HTTP_API.md)
 为了配合扩展的文件访问，实现了API，理论上只要API一致，就可以通过扩展实现简单管理。
-[API](https://github.com/shinemoon/releaseReadPaper/blob/main/WIFI_HTTP_API.md)
 
 
 ### 字体
@@ -37,42 +37,33 @@ ReadPaper Utils@Firefox: 审查中
 - 从扩展界面进行字体压缩调整以及生成 (老的打包程序依然保留可以使用，但是类似的，后续可能不再更新）
 - ~ 字体文件大小没有限制（不是..)，因为用下面的工具生成的文件size最大4MB左右，通常在2MB以内 ~
 
-![GUI](https://github.com/shinemoon/releaseReadPaper/blob/main/pics/Font.png)
+![GUI](https://github.com/shinemoon/M5ReadPaper/blob/main/wikipics/fontgenerator.png)
 
+![Font](https://github.com/shinemoon/M5ReadPaper/blob/main/wikipics/fontdemo.jpg)
 
-![Font](https://github.com/shinemoon/releaseReadPaper/blob/main/pics/fontdemo.png)
+有部分预生成的字体文件在[Fonts](https://github.com/shinemoon/M5ReadPaper/tree/main/Fonts)可以找到做参考
 
 
 ### 壁纸
 
 - 放置在/image目录下
-- 如果该目录下有图片存在，优先设定当前书籍同名壁纸，然后是default.png，如果都没有，则使用系统自带壁纸（不再用随机壁纸）。
+- 如果该目录下有图片存在，
+    1. 优先设定当前书籍同名壁纸;
+    2. 然后是试图看看有没有可以模糊匹配的壁纸（即试图找到第一个被当前书名所包含的图片名,例如， 《古龙作品集-XXXXX.txt》会试图使用"古龙.png"或者"作品集.png"之类）;
+    3. 然后是根据设备的显示配置，使用default.png，或者是随机的图片；
+    4. 当卡上不存在随机图片，或者虽然设置为默认壁纸但是不存在default.png时，则使用系统自带壁纸;
+
+可以借助扩展的工具来做简单处理：
+![mg](https://github.com/shinemoon/M5ReadPaper/blob/main/wikipics/pic.png)
 
 
 ## 安装
 
 到M5Stack的烧录程序中搜索**ReadPaper**即可
-![M5StackBurn](https://github.com/shinemoon/releaseReadPaper/blob/main/pics/publish.png)
+![M5StackBurn](https://github.com/shinemoon/M5ReadPaper/blob/main/wikipics/publish.png)
 
 
-## 图样
-
-锁屏    
-![demo](https://github.com/shinemoon/releaseReadPaper/blob/main/pics/demo.jpg)
-![demo](https://github.com/shinemoon/releaseReadPaper/blob/main/pics/demo3.jpg)
-
-竖排阅读
-
-![demo](https://github.com/shinemoon/releaseReadPaper/blob/main/pics/demo2.jpg)
-
-深色模式
-![demo](https://github.com/shinemoon/releaseReadPaper/blob/main/pics/demo4.jpg)
-
-阅读菜单    
-![demoI](https://github.com/shinemoon/releaseReadPaper/blob/main/pics/demoI.jpg)
-
-主菜单    
-![demoII](https://github.com/shinemoon/releaseReadPaper/blob/main/pics/demoII.jpg)
+## [截屏图样](https://github.com/shinemoon/M5ReadPaper.wiki/blob/main/ScreenShot.md)
 
 
 ## 感谢
