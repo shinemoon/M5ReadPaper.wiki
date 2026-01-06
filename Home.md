@@ -9,7 +9,19 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
 - 双击解锁
 - 左右翻页
 - 点击中心区域菜单
+- 阅读时四个角落的点击（**单击！**)：
+    * **左上角**：目录/索引列表
+    * **右上角**：增删书签
+    * **右下角**：自动翻页以及未来扩展功能
+    * **左下角**：快速锁屏
 - AllinOne的浏览器扩展管理工具
+
+## 安装
+固件安装， 使用[M5Stack官方烧录工具](https://docs.m5stack.com/zh_CN/uiflow/m5burner/intro), 参考官方教程，在PAPER分类找到ReadPaper即可：
+
+![Installation](https://github.com/shinemoon/M5ReadPaper/blob/main/webapp/extension/assets/publish.png)
+
+
 
 ## 客户端工具
 
@@ -42,6 +54,16 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
 ![Font](https://github.com/shinemoon/M5ReadPaper/blob/main/wikipics/fontdemo.jpg)
 
 有部分预生成的字体文件在[Fonts](https://github.com/shinemoon/M5ReadPaper/tree/main/Fonts)可以找到做参考
+
+
+### 目录 
+
+目录支持需要利用扩展生成对应书籍的.idx同名文件并且上传到`/books`目录中
+
+
+### 书签
+
+每本书支持十个循环利用的书签slot，以及一个在锁屏、关机情况下自动保存的Auto书签位（注意：Auto只会记录本书读得最远得地址）
 
 
 ### 壁纸
