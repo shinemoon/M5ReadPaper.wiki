@@ -37,7 +37,7 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
 
 安卓移动端：在Firefox上架前，推荐狐猴浏览器然后从内嵌Chrome或者Edge市场安装.
 
-## [HTTP API](https://github.com/shinemoon/M5ReadPaper.wiki/blob/main/WIFI_HTTP_API.md)
+### [HTTP API](https://github.com/shinemoon/M5ReadPaper.wiki/blob/main/WIFI_HTTP_API.md)
 为了配合扩展的文件访问，实现了API，理论上只要API一致，就可以通过扩展实现简单管理。
 
 
