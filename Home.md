@@ -85,7 +85,7 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
 ![M5StackBurn](https://github.com/shinemoon/M5ReadPaper/blob/main/wikipics/publish.png)
 
 
-## [截屏图样](https://github.com/shinemoon/M5ReadPaper.wiki/blob/main/ScreenShot.md)
+## [截屏图样](https://github.com/shinemoon/M5ReadPaper/wiki/ScreenShot)
 
 
 ## 感谢
