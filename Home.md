@@ -34,8 +34,9 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
 [ReadPaper Utils@Google Chrome (梯子）](https://chromewebstore.google.com/detail/readpaper-utils/fgkgjmmeoaojnhkeiebbibgbodikmgoe)    
 [ReadPaper Utils@MicroSoft Edge](https://microsoftedge.microsoft.com/addons/detail/readpaper-utils/ablggfkhbegbnlgjbleoklekinmglnia)    
 [ReadPaper Utils@Firefox](https://addons.mozilla.org/zh-CN/firefox/addon/readpaper-utils/)   
-
-安卓移动端：在Firefox上架前，推荐狐猴浏览器然后从内嵌Chrome或者Edge市场安装.
+- 安卓设备可以安装Firefox在移动设备上使用本工具；
+- *目前IOS端似乎各家浏览器都不支持扩展安装，所以暂时无法支持*
+- 除火狐外，安卓端还有些第三方浏览器可以支持使用Chrome或者Edge扩展，如果需要可以自行搜索。
 
 ### [HTTP API](https://github.com/shinemoon/M5ReadPaper.wiki/blob/main/WIFI_HTTP_API.md)
 为了配合扩展的文件访问，实现了API，理论上只要API一致，就可以通过扩展实现简单管理。
