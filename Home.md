@@ -41,7 +41,7 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
 为了配合扩展的文件访问，实现了API，理论上只要API一致，就可以通过扩展实现简单管理。
 
 
-### 字体
+## 字体
 
 - 放置在/font目录下
 - 然后在主菜单中选择启用
@@ -56,17 +56,17 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
 有部分预生成的字体文件在[Fonts](https://github.com/shinemoon/M5ReadPaper/tree/main/Fonts)可以找到做参考
 
 
-### 目录 
+## 目录 
 
 目录支持需要利用扩展生成对应书籍的.idx同名文件并且上传到`/books`目录中
 
 
-### 书签
+## 书签
 
 每本书支持十个循环利用的书签slot，以及一个在锁屏、关机情况下自动保存的Auto书签位（注意：Auto只会记录本书读得最远得地址）
 
 
-### 壁纸
+## 壁纸
 
 - 放置在/image目录下
 - 如果该目录下有图片存在，
@@ -77,6 +77,12 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
 
 可以借助扩展的工具来做简单处理：
 ![mg](https://github.com/shinemoon/M5ReadPaper/blob/main/wikipics/pic.png)
+
+## 自动阅读
+
+阅读中点击屏幕右下角，将会显示自动阅读设置条，从四档速度中选择一档，点击播放键，**之后点击空白处返回阅读**即可；
+
+*自动翻页期间，屏幕中部会有卡标显示提示表示当前自动翻页进行中；*
 
 
 ## 安装
