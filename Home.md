@@ -98,7 +98,9 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
 
 总的来说，截屏设计初衷是为了能勉强顶替书摘分享的功能，双击顶部中央，会出现‘截图中’字样，消失后，图片存入/sd/screenshots目录；之后可以通过读卡器或者扩展工具来下载图片；
 
-同时如果SD卡根目录存在scback.png文件，那么截图将会以该文件作为背景生成（……适合拿来发社交媒体分享）。
+同时如果SD卡根目录存在scback.png文件，那么截图将会以该文件作为背景生成（……适合拿来发社交媒体分享）。背景图片请尽量使用540x960尺寸为佳。
+
+<img width="270" height="480" alt="readpaper_screen_2026_01_30_23_19_21" src="https://github.com/user-attachments/assets/68c2d434-09c4-42f4-b5df-50b8f5ec0868" />
 
 ## 安装
 
