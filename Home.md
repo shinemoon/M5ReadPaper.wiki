@@ -80,14 +80,16 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
     3. 然后是根据设备的显示配置，使用default.png，或者是随机的图片；
     4. 当卡上不存在随机图片，或者虽然设置为默认壁纸但是不存在default.png时，则使用系统自带壁纸;
 
+
+可以借助扩展的工具来做简单处理：
+![mg](https://github.com/shinemoon/M5ReadPaper/blob/main/wikipics/pic.png)
+
 ## 阅读时间
 - 设备侧(V1.6.8+)，在阅读菜单的汇总“已读”信息点击可以进入更详细的阅读时间统计界面；
 - 扩展侧（V1.6.6+),可以打开查看完整报告和导出图片记录；
 - 扩展侧（V1.6.11+)，支持阅读记录本地保存汇总和导入导出功能；即，每次由设备查看、导出阅读记录时，会自动合入本地数据库，之后可以脱机使用；同时，导入导出功能也可以让阅读记录脱离开设备进行持久化保存和搬移；具体文件格式为JSON，可以自行打开了解；
  
 
-可以借助扩展的工具来做简单处理：
-![mg](https://github.com/shinemoon/M5ReadPaper/blob/main/wikipics/pic.png)
 
 ## 自动阅读
 
