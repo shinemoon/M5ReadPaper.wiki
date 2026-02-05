@@ -104,7 +104,7 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
 
 同时如果SD卡根目录存在scback.png文件，那么截图将会以该文件作为背景生成（……适合拿来发社交媒体分享）。背景图片请尽量使用540x960尺寸为佳。
 
-<img width="270" height="480" alt="readpaper_screen_2026_01_30_23_19_21" src="https://github.com/user-attachments/assets/68c2d434-09c4-42f4-b5df-50b8f5ec0868" />
+<img width="270" height="480" alt="看不见的城市_2026_02_03_23_30_03" src="https://github.com/user-attachments/assets/ab2e9f54-b657-40d6-ad09-9ad7f380211a" />
 
 ## 安装
 
