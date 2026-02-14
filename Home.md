@@ -106,6 +106,10 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
 
 <img width="270" height="480" alt="看不见的城市_2026_02_03_23_30_03" src="https://github.com/user-attachments/assets/ab2e9f54-b657-40d6-ad09-9ad7f380211a" />
 
+## 联线待机
+
+具体参见[关于联线待机](https://github.com/shinemoon/M5ReadPaper/wiki/%E5%85%B3%E4%BA%8E%E8%81%94%E7%BA%BF%E5%BE%85%E6%9C%BA)
+
 ## 安装
 
 到M5Stack的烧录程序中搜索**ReadPaper**即可
