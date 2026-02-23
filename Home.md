@@ -108,6 +108,8 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
 
 ## 联线待机
 
+从固件V1.7.0开始，支持联线待机功能。
+
 具体参见[关于联线待机](https://github.com/shinemoon/M5ReadPaper/wiki/%E5%85%B3%E4%BA%8E%E8%81%94%E7%BA%BF%E5%BE%85%E6%9C%BA)
 
 ## 安装
