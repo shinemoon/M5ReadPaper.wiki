@@ -83,7 +83,7 @@ Yet Another PaperS3 Text Reader: 出于个人趣味的一个读书固件。
     4. 当卡上不存在随机图片，或者虽然设置为默认壁纸但是不存在default.png时，则使用系统自带壁纸;
 - V1.7.7之后对‘默认’锁屏改为藏书票性质，而书票的背景与封面图片遵照上述的规则,当读到最后一页，再次锁屏将看到完成的盖章，可用于分享（配合截图功能）；
 
-![mg](https://github.com/shinemoon/M5ReadPaper/blob/main/wikipics/receipt.png)
+![mg](https://github.com/shinemoon/M5ReadPaper/blob/main/wikipics/receipt.jpg)
 
 
 
